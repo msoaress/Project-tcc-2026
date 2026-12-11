@@ -12,6 +12,7 @@ class chat_assistente:
     # modelos disponiveis
 
        self.modelos_locais =["openai/gpt-oss-20b"]
+
        self.api=st.secrets["api_key"]
 
       
