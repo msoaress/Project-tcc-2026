@@ -130,7 +130,7 @@ with st.sidebar:
 #with st.container(horizontal=True, horizontal_alignment="left",):
    # st.selectbox("Available models", [modelo for modelo in modelos_locais],width= 200)
 
-st.title(':blue[AI Assistant] :green[🚀]', text_alignment= 'center')
+st.title(':blue[AI Assistant document ] :green[🚀]', text_alignment= 'center')
 st.space(10)
 
 
